@@ -1,0 +1,10 @@
+anthropic
+google-genai
+kiwipiepy
+matplotlib
+numpy
+openai
+openpyxl
+pandas
+scikit-learn
+statsmodels

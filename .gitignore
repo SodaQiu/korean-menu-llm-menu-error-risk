@@ -1,0 +1,23 @@
+.venv/
+.idea/
+*.iml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local credentials and environment files
+api_key
+.env
+.env.*
+!.env.example
+
+# Generated experiment artifacts (data will be added separately)
+**/outputs/
+**/audit_outputs/
+**/previous versions/
+*.log
