@@ -1,6 +1,6 @@
 # Korean Menu LLM Error-Risk Analysis
 
-This repository contains the Python code for Korean menu-category classification experiments and downstream error-risk analyses. It is a code-only release: datasets, frozen model outputs, experiment logs, figures, and result tables are not included in the initial commit.
+This repository contains the Python code for Korean menu-category classification experiments and downstream error-risk analyses. The initial commit was code-only; prompts, the locked demonstrations, and the gold-standard labels are now included under `docs/` and `data/`.
 
 ## Repository contents
 
@@ -14,6 +14,23 @@ hypothesis_analysis/                   H1/H2 and error-risk analyses
 ```
 
 The scripts retained from the earlier repository are included without changes to their experimental logic. Local absolute project paths in active experiment scripts were replaced with paths derived from each script's location so that the repository can be cloned elsewhere.
+
+## Prompts, demonstrations, and gold labels
+
+```text
+docs/01_zero_shot_prompt.md     Exact Korean zero-shot prompt (system + user template)
+docs/02_five_shot_prompt.md     Exact Korean five-shot prompt with the fully rendered 120-line demonstration block
+docs/03_demonstrations.md       The 120 locked demonstrations: provenance, columns, order
+docs/04_api_settings.md         Model identifiers, request parameters, structured-output schema, environment
+docs/05_risk_scoring.md         Risk-score definitions and the script for each table
+docs/06_reproduction.md         Data split (426 development / 4,574 evaluation) and reproduction procedure
+docs/07_category_distribution.md  Category-level Gold/Development/Evaluation counts for the 24 categories
+data/goldset_5000.csv           5,000-item gold-standard set (menu names and labels; store-level fields removed)
+data/locked_5shot_demonstrations.xlsx  The 120 locked demonstrations (drop-in format for the evaluation scripts)
+```
+
+The raw crawled corpus is not redistributed; see `docs/06_reproduction.md` for
+the release policy.
 
 ## Environment
 
@@ -116,5 +133,5 @@ The plotting script uses the same ranking convention and writes generated files 
 
 - The configured model identifiers are `gpt-4.1-mini`, `claude-haiku-4-5`, and `gemini-3.5-flash-lite`.
 - API scripts request `temperature=0`; provider-side enforcement cannot be inferred solely from the request code.
-- No dataset, model response, result table, figure, or run log is included in this code-only commit.
+- Model responses, run logs, figures, and result tables are not included. The gold-standard labels and locked demonstrations are under `data/`; the exact prompts are under `docs/`.
 - No project-wide software or data license has been declared yet.
