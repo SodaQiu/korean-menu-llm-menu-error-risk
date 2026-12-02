@@ -24,6 +24,7 @@ docs/03_demonstrations.md       The 120 locked demonstrations: provenance, colum
 docs/04_api_settings.md         Model identifiers, request parameters, structured-output schema, environment
 docs/05_risk_scoring.md         Risk-score definitions and the script for each table
 docs/06_reproduction.md         Data split (426 development / 4,574 evaluation) and reproduction procedure
+docs/07_category_distribution.md  Category-level Gold/Development/Evaluation counts for the 24 categories
 data/goldset_5000.csv           5,000-item gold-standard set (menu names and labels; store-level fields removed)
 data/locked_5shot_demonstrations.xlsx  The 120 locked demonstrations (drop-in format for the evaluation scripts)
 ```
