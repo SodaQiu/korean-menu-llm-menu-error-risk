@@ -1,0 +1,121 @@
+﻿category,demo_rank,sample_row_id,menu_name,gold_label,demo_random_seed,source_pool
+구이류,1,3572,(180g)한돈 명품목살,구이류,42,7shot_sensitivity_development_pool
+구이류,2,2305,직火 막창1인분 (소금/양념/데리)(데리야끼막창 (반찬x)),구이류,42,7shot_sensitivity_development_pool
+구이류,3,2966,떡갈비,구이류,42,7shot_sensitivity_development_pool
+구이류,4,167,어!!쭈불이 매콤한맛,구이류,42,7shot_sensitivity_development_pool
+구이류,5,4925,오삼불고기백반(3인),구이류,42,7shot_sensitivity_development_pool
+국류,1,4634,사골 순대국(보통),국류,42,7shot_sensitivity_development_pool
+국류,2,596,왕갈비전복해장국,국류,42,7shot_sensitivity_development_pool
+국류,3,2324,우거지 양선지 해장국,국류,42,7shot_sensitivity_development_pool
+국류,4,4878,미니국물(잔치육수),국류,42,7shot_sensitivity_development_pool
+국류,5,4505,미니장국,국류,42,7shot_sensitivity_development_pool
+기타,1,2241,홈메이드 슬로,기타,42,7shot_sensitivity_development_pool
+기타,2,2259,[5가지맛] 치파포 V5™,기타,42,7shot_sensitivity_development_pool
+기타,3,1835,청양순살고추마요,기타,42,7shot_sensitivity_development_pool
+기타,4,3787,모듬오뎅,기타,42,7shot_sensitivity_development_pool
+기타,5,948,크림치즈새우퐁듀,기타,42,7shot_sensitivity_development_pool
+만두류,1,1809,교자만두,만두류,42,7shot_sensitivity_development_pool
+만두류,2,766,마라 왕교자 4p,만두류,42,7shot_sensitivity_development_pool
+만두류,3,3708,만두 1인 세트,만두류,42,7shot_sensitivity_development_pool
+만두류,4,3554,달인 군만두,만두류,42,7shot_sensitivity_development_pool
+만두류,5,2320,(검정) 탐나 문어만두 6개,만두류,42,7shot_sensitivity_development_pool
+면류,1,408,[대표]날치알 크림 우동 파스타(기본),면류,42,7shot_sensitivity_development_pool
+면류,2,3948,마제소바(+차슈추가),면류,42,7shot_sensitivity_development_pool
+면류,3,4558,빼쉐크레마,면류,42,7shot_sensitivity_development_pool
+면류,4,940,대파우동,면류,42,7shot_sensitivity_development_pool
+면류,5,3180,비빌수록 군침도는 오색  [비빔국수],면류,42,7shot_sensitivity_development_pool
+무침류,1,4056,미나리무침,무침류,42,7shot_sensitivity_development_pool
+무침류,2,4131,별미 갑오징어 무침회(갑오징어무침회),무침류,42,7shot_sensitivity_development_pool
+무침류,3,1606,오징어숙회무침,무침류,42,7shot_sensitivity_development_pool
+무침류,4,3856,통골뱅이무침,무침류,42,7shot_sensitivity_development_pool
+무침류,5,4289,무말랭이무침(120g),무침류,42,7shot_sensitivity_development_pool
+반찬류,1,59,상큼한백김치(1팩),반찬류,42,7shot_sensitivity_development_pool
+반찬류,2,1368,묵은지,반찬류,42,7shot_sensitivity_development_pool
+반찬류,3,2086,"군침이 싸악~ 도네, 오징어 젓갈",반찬류,42,7shot_sensitivity_development_pool
+반찬류,4,3263,통영어리굴젓(150g),반찬류,42,7shot_sensitivity_development_pool
+반찬류,5,1050,(쫄깃탱글~)낙지젓무침(100g),반찬류,42,7shot_sensitivity_development_pool
+밥류,1,3609,제육덮밥,밥류,42,7shot_sensitivity_development_pool
+밥류,2,4971,치킨마요덮밥 도시락,밥류,42,7shot_sensitivity_development_pool
+밥류,3,1474,불고기야채비빔밥,밥류,42,7shot_sensitivity_development_pool
+밥류,4,1620,날치알주먹밥,밥류,42,7shot_sensitivity_development_pool
+밥류,5,3594,볶음김치참치마요,밥류,42,7shot_sensitivity_development_pool
+복합메뉴,1,2446,갈치구이 정식(3조각),복합메뉴,42,7shot_sensitivity_development_pool
+복합메뉴,2,1919,치즈돈까스도시락[[NO컷팅]],복합메뉴,42,7shot_sensitivity_development_pool
+복합메뉴,3,2686,치킨 포테이토,복합메뉴,42,7shot_sensitivity_development_pool
+복합메뉴,4,3198,곱창+막창 반반(알찬세트 2인),복합메뉴,42,7shot_sensitivity_development_pool
+복합메뉴,5,403,알싸한마늘보쌈(대(3~4人+쟁반국수),복합메뉴,42,7shot_sensitivity_development_pool
+볶음류,1,3929,[ 2~3인 ] 치킨 로제떡볶이(2~3인분),볶음류,42,7shot_sensitivity_development_pool
+볶음류,2,2634,1인치즈폭포떡볶이,볶음류,42,7shot_sensitivity_development_pool
+볶음류,3,3052,국물떡볶이,볶음류,42,7shot_sensitivity_development_pool
+볶음류,4,903,[점심특선]열탄제육볶음,볶음류,42,7shot_sensitivity_development_pool
+볶음류,5,1905,로제떡볶이,볶음류,42,7shot_sensitivity_development_pool
+부침류,1,1710,해물부추전,부침류,42,7shot_sensitivity_development_pool
+부침류,2,3757,메밀전병(2개 썰어서),부침류,42,7shot_sensitivity_development_pool
+부침류,3,2968,메밀전병,부침류,42,7shot_sensitivity_development_pool
+부침류,4,1398,[BEST]모듬전,부침류,42,7shot_sensitivity_development_pool
+부침류,5,2925,육전(추가메뉴),부침류,42,7shot_sensitivity_development_pool
+비가열류(생식),1,1411,황제물회[해산물 듬뿍](황제물회(중) 3인),비가열류(생식),42,7shot_sensitivity_development_pool
+비가열류(생식),2,3774,바질 카프레제(R),비가열류(생식),42,7shot_sensitivity_development_pool
+비가열류(생식),3,4305,우연이,비가열류(생식),42,7shot_sensitivity_development_pool
+비가열류(생식),4,1331,생연어회 20p,비가열류(생식),42,7shot_sensitivity_development_pool
+비가열류(생식),5,4024,완도산 광어+도다리(대4인(야채사발면음료수매운탕포함),비가열류(생식),42,7shot_sensitivity_development_pool
+사이드메뉴,1,3274,소스 추가) 갈릭디핑 소스,사이드메뉴,42,7shot_sensitivity_development_pool
+사이드메뉴,2,2048,추억의 쫄면 사리,사이드메뉴,42,7shot_sensitivity_development_pool
+사이드메뉴,3,3039,겉절이,사이드메뉴,42,7shot_sensitivity_development_pool
+사이드메뉴,4,2655,가오리젓갈(130g),사이드메뉴,42,7shot_sensitivity_development_pool
+사이드메뉴,5,1909,중국당면(4줄),사이드메뉴,42,7shot_sensitivity_development_pool
+소수류,1,438,막대 아이스크림(바밤바),소수류,42,7shot_sensitivity_development_pool
+소수류,2,3779,펠리치따 2콤보 젤라또(블루베리+씨쏠트카라멜각120g,소수류,42,7shot_sensitivity_development_pool
+소수류,3,4474,그래놀라그릭요거트(그릭요거트100g+수제그래놀라50g),소수류,42,7shot_sensitivity_development_pool
+소수류,4,638,단호박비건스프(200g),소수류,42,7shot_sensitivity_development_pool
+소수류,5,1146,100%모짜렐라치즈,소수류,42,7shot_sensitivity_development_pool
+외국식,1,3057,풀드포크 L,외국식,42,7shot_sensitivity_development_pool
+외국식,2,2589,미트볼페퍼로니피자 M,외국식,42,7shot_sensitivity_development_pool
+외국식,3,3199,베이컨체다치즈 피자(L),외국식,42,7shot_sensitivity_development_pool
+외국식,4,108,콘치즈 피자(L),외국식,42,7shot_sensitivity_development_pool
+외국식,5,2460,리얼고구마(R (25cm)),외국식,42,7shot_sensitivity_development_pool
+음료·차류,1,2256,산 막사볼,음료·차류,42,7shot_sensitivity_development_pool
+음료·차류,2,58,식후 혈당 관리 여주차(500ml),음료·차류,42,7shot_sensitivity_development_pool
+음료·차류,3,1420,흑당죠리퐁밀크 ONLY ICE(24oz),음료·차류,42,7shot_sensitivity_development_pool
+음료·차류,4,809,카라멜 마끼아또,음료·차류,42,7shot_sensitivity_development_pool
+음료·차류,5,4951,옥수수수염차,음료·차류,42,7shot_sensitivity_development_pool
+제과류,1,298,크림 치즈 크래커,제과류,42,7shot_sensitivity_development_pool
+제과류,2,3580,나초와 살사(Nachos & Tomato Salsa),제과류,42,7shot_sensitivity_development_pool
+제과류,3,4241,바나나 크레페,제과류,42,7shot_sensitivity_development_pool
+제과류,4,1504,더블초코칩 크루키,제과류,42,7shot_sensitivity_development_pool
+제과류,5,2976,옛날팥빙수,제과류,42,7shot_sensitivity_development_pool
+제빵류,1,341,프레쉬버거,제빵류,42,7shot_sensitivity_development_pool
+제빵류,2,774,(14가지맛)마틸다아메리칸뚱와플(단품),제빵류,42,7shot_sensitivity_development_pool
+제빵류,3,4317,통다리살 치킨 랩,제빵류,42,7shot_sensitivity_development_pool
+제빵류,4,249,싱글 치즈버거,제빵류,42,7shot_sensitivity_development_pool
+제빵류,5,2546,비프 라구 토스트,제빵류,42,7shot_sensitivity_development_pool
+조림류,1,4515,고등어조림정식(고등어실속(조림만 2인분)),조림류,42,7shot_sensitivity_development_pool
+조림류,2,1704,일반미니족(中),조림류,42,7shot_sensitivity_development_pool
+조림류,3,4612,어리굴젓보쌈(소),조림류,42,7shot_sensitivity_development_pool
+조림류,4,3229,직화족발 (실속 고기만)(소 (600g)),조림류,42,7shot_sensitivity_development_pool
+조림류,5,1700,불보쌈(4인상(4~5인)),조림류,42,7shot_sensitivity_development_pool
+주류,1,2563,뱅쇼ㅡ유러피안갬성(괴물용량1L캔 (ICE)),주류,42,7shot_sensitivity_development_pool
+주류,2,2725,한라토닉,주류,42,7shot_sensitivity_development_pool
+주류,3,3489,맑은동동주,주류,42,7shot_sensitivity_development_pool
+주류,4,933,유노비진17(아이짱) / 900ml,주류,42,7shot_sensitivity_development_pool
+주류,5,4243,"페이레스 솔란, 까베르네 소비뇽",주류,42,7shot_sensitivity_development_pool
+죽류,1,2285,jukstaurant(짬뽕달인레시피)삼선짬뽕죽,죽류,42,7shot_sensitivity_development_pool
+죽류,2,4694,항암현미채소죽,죽류,42,7shot_sensitivity_development_pool
+죽류,3,1111,죽순버섯,죽류,42,7shot_sensitivity_development_pool
+죽류,4,3312,김치콩나물죽 (반죽),죽류,42,7shot_sensitivity_development_pool
+죽류,5,2099,jukstaurant(재료토종/맛MZ)녹두죽,죽류,42,7shot_sensitivity_development_pool
+찜류,1,3940,알곤이찜[재주문 1위메뉴](소),찜류,42,7shot_sensitivity_development_pool
+찜류,2,4578,모둠순대,찜류,42,7shot_sensitivity_development_pool
+찜류,3,2232,해물의 꽃 게찜(대),찜류,42,7shot_sensitivity_development_pool
+찜류,4,893,[1인]꽃게찜(절단꽃게)(1인),찜류,42,7shot_sensitivity_development_pool
+찜류,5,2016,수입 삼겹 국산김치찜(1인세트),찜류,42,7shot_sensitivity_development_pool
+탕·찌개·전골류,1,1482,해물아구지리(특대(5인기준)),탕·찌개·전골류,42,7shot_sensitivity_development_pool
+탕·찌개·전골류,2,2457,갈비탕[곱],탕·찌개·전골류,42,7shot_sensitivity_development_pool
+탕·찌개·전골류,3,1346,대동 부대찌개,탕·찌개·전골류,42,7shot_sensitivity_development_pool
+탕·찌개·전골류,4,4443,[얼큰하고 녹진한] 소곱창전골(대),탕·찌개·전골류,42,7shot_sensitivity_development_pool
+탕·찌개·전골류,5,4617,30년전통육개장(NEW?),탕·찌개·전골류,42,7shot_sensitivity_development_pool
+튀김류,1,3547,콘크런치 오징어,튀김류,42,7shot_sensitivity_development_pool
+튀김류,2,4379,탕수육(소),튀김류,42,7shot_sensitivity_development_pool
+튀김류,3,3728,리치킨BBQ(L),튀김류,42,7shot_sensitivity_development_pool
+튀김류,4,535,[왜..자..꾸..생각나지..]매운 마늘간장치킨,튀김류,42,7shot_sensitivity_development_pool
+튀김류,5,4676,바베큐 통날개 치킨,튀김류,42,7shot_sensitivity_development_pool
