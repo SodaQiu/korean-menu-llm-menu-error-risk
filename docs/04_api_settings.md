@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Model identifier | `gpt-4.1-mini` | `claude-haiku-4-5` | `gemini-3.5-flash-lite` |
 | Temperature (requested) | 0.0 | 0.0 | 0.0 |
-| Max output tokens | API default | 120 | API default |
+| Max output tokens | 60 | 120 | 60 |
 | Structured output | Forced function call `classify_menu` | Forced tool call `classify_menu` | Forced tool call `classify_menu` |
 | Script (zero-shot) | `zero_shot_exam/run_gpt_zero_shot_main_evaluation_gpt.py` | `zero_shot_exam/run_claude_zero_shot_main_evaluation_claude.py` | `zero_shot_exam/run_gemini_zero_shot_main_evaluation_gemini.py` |
 | Script (five-shot) | `few_shot_exam/run_gpt_few_shot_main_evaluation_gpt.py` | `few_shot_exam/run_claude_few_shot_main_evaluation_claude.py` | `few_shot_exam/run_gemini_few_shot_main_evaluation_gemini.py` |
