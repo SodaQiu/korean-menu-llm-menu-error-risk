@@ -151,3 +151,10 @@ The plotting script uses the same ranking convention and writes generated files 
 - API scripts request `temperature=0`; provider-side enforcement cannot be inferred solely from the request code.
 - Model responses, run logs, figures, and result tables are not included. The gold-standard labels and locked demonstrations are under `data/`; the exact prompts are under `docs/`.
 - No project-wide software or data license has been declared yet.
+
+## License
+
+The source code in this repository is released under the MIT License (see `LICENSE`).
+The data files — the gold-standard set, the locked demonstrations, the measurement
+dictionary, and the frozen evaluation outputs — are released under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
