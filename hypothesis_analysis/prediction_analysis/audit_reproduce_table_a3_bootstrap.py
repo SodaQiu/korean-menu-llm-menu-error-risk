@@ -30,16 +30,16 @@ MODELS = ("gpt", "claude", "gemini")
 FLAG_COLUMNS = ("pilot_405", "dev_dup_163", "fewshot_dup_43")
 
 
+# Same fallback convention as fit_rq3a_baselines.py: read the released copy
+# under "outputs" when present, otherwise the maintainer's local
+# "previous versions" folder.
+_DEV_DIR = ROOT / "development_sampling_shot_experiments" / "final_fewshot_selection_5repeat_3fold"
 DEV_FILES = {
-    "gpt": ROOT
-    / "development_sampling_shot_experiments"
-    / "final_fewshot_selection_5repeat_3fold"
-    / "previous versions"
+    "gpt": _DEV_DIR
+    / ("outputs" if (_DEV_DIR / "outputs" / "development_fewshot_selection_results.xlsx").exists() else "previous versions")
     / "development_fewshot_selection_results.xlsx",
-    "claude": ROOT
-    / "development_sampling_shot_experiments"
-    / "final_fewshot_selection_5repeat_3fold"
-    / "previous versions"
+    "claude": _DEV_DIR
+    / ("outputs" if (_DEV_DIR / "outputs" / "development_fewshot_selection_results_claude.xlsx").exists() else "previous versions")
     / "development_fewshot_selection_results_claude.xlsx",
     "gemini": ROOT
     / "development_sampling_shot_experiments"

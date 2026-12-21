@@ -45,6 +45,6 @@ Rows sorted by `(category, demo_rank)` with a stable sort; each row rendered as
 ## Using the file with the evaluation scripts
 
 The few-shot scripts read the file from the path constant `DEMO_FILE`
-(`development_sampling_shot_experiments/1-7_shot_exam/outputs/locked_5shot_demonstrations.xlsx`).
+(`development_sampling_shot_experiments/1-7_shot_exam/outputs/final_main_evaluation_demo_lock/locked_5shot_demonstrations.xlsx`).
 To run them with this release, copy `data/locked_5shot_demonstrations.xlsx` to
 that path (or adjust `DEMO_FILE`).

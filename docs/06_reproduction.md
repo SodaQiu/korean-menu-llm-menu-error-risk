@@ -12,7 +12,7 @@
 | `split_initial` | Initial split: `development_300` / `main_eval_4700` |
 | `split_final` | Final split used in the paper: `development` (426) / `evaluation` (4,574) |
 | `gold_main_category_orig` | Label before adjudication |
-| `gold_main_category_final` | Final gold label (after adjudication of the 332 double-annotated disagreements) |
+| `gold_main_category_final` | Final gold label (after adjudication of the 331 disagreements and one single-annotated item) |
 | `adjudicated_yn` | Whether the item went through adjudication |
 | `label_changed_yn` | Whether adjudication changed the label |
 
@@ -30,7 +30,31 @@ Three prespecified flag sets over the 4,574 evaluation items are used in the
 sensitivity analyses (Table A1, Table A3): pilot-exposed items (n = 405),
 development-name duplicates (n = 163), few-shot-demonstration-name duplicates
 (n = 43); union n = 559. Evaluation subsets: 4,574 / 4,169 / 4,411 / 4,531 /
-4,015.
+4,015. The flag file itself is
+`hypothesis_analysis/prediction_analysis/중복노출플래그_통합_sample_ids.csv`
+(columns `sample_id`, `menu_name`, `pilot_405`, `dev_dup_163`,
+`fewshot_dup_43`; one row per flagged item).
+
+The name-duplicate flags use a dedicated normalization that is looser than
+`normalize_menu_group` in `fit_eir_riskmodel.py` (which removes whitespace
+only and is the grouping key for cross-fitting and group-based resampling):
+NFKC normalization and lowercasing; repeated removal of parenthesized
+segments whose content contains no further parentheses or brackets (nested
+parentheses are peeled from the inside out); a single-pass removal of
+square-bracketed segments; and removal of every remaining character except
+Korean syllables, Latin letters, and digits. Names consisting entirely of
+such decorations normalize to an empty key, and empty keys participate in
+matching (19 of the 163 development-name duplicates arise this way). An
+evaluation item is flagged when its normalized key also occurs in the
+426-item development set (`dev_dup_163`) or among the 120 locked
+demonstrations (`fewshot_dup_43`); because the demonstrations are drawn from
+the development set, the 43 are a subset of the 163. The pilot-exposure flag
+(`pilot_405`) is a historical record of items used during early tool
+development and cannot be regenerated from the released data.
+`hypothesis_analysis/prediction_analysis/make_duplicate_exposure_flags.py`
+recomputes the two name-duplicate flags from `data/goldset_5000.csv` and
+`data/locked_5shot_demonstrations.csv` and verifies that they match the
+shipped flag file at the sample-ID level.
 
 ## Reproduction order
 
@@ -60,5 +84,7 @@ development-name duplicates (n = 163), few-shot-demonstration-name duplicates
   the released gold set. The gold labels themselves were produced by the
   authors and are released with the menu names, which are publicly displayed
   menu information.
-- Frozen model outputs (per-item predictions, OOF score files) are not part of
-  this commit; they may be added separately by the maintainers.
+- Frozen model outputs (per-item predictions, OOF score files, and the
+  development-set prediction workbooks used by the category-risk baseline)
+  are included in the repository. Raw API response logs and selected
+  generated artifacts are excluded from the release.
