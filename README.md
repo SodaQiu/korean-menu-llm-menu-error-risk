@@ -50,7 +50,7 @@ The repository provides the source code, gold-standard labels, classification pr
 
 ## Environment
 
-Python 3.10 or later is recommended.
+The original experiments and analyses were run with Python 3.11.9. Python 3.10 or later is recommended.
 
 ```powershell
 python -m venv .venv
@@ -150,7 +150,7 @@ The plotting script uses the same ranking convention and writes generated files 
 - The configured model identifiers are `gpt-4.1-mini`, `claude-haiku-4-5`, and `gemini-3.5-flash-lite`.
 - API scripts request `temperature=0`; provider-side enforcement cannot be inferred solely from the request code.
 - Frozen item-level predictions and intermediate analysis outputs are included in the repository. Raw API response logs and selected generated artifacts are excluded from the release.
-- The analysis pipeline (Table 6, Appendix Tables A1–A4, and the recall-at-budget figure) was re-executed end to end in a fresh environment with Python 3.12.13 and the pinned package versions in `requirements.txt`.
+- The original runs used Python 3.11.9. The analysis pipeline (Table 6, Appendix Tables A1–A4, and the recall-at-budget figure) was additionally re-executed end to end in a fresh environment with Python 3.12.13 and the pinned package versions in `requirements.txt`.
 - The duplicate-exposure flag file used by the sensitivity analyses (`hypothesis_analysis/prediction_analysis/중복노출플래그_통합_sample_ids.csv`) ships with the repository; its normalization rule is documented and verifiable with `hypothesis_analysis/prediction_analysis/make_duplicate_exposure_flags.py` (see `docs/06_reproduction.md`).
 
 ## License
