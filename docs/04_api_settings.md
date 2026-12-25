@@ -33,5 +33,5 @@ Notes:
   scikit-learn, statsmodels).
 - API credentials are read from environment variables (`OPENAI_API_KEY`,
   `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`). No key is stored in the repository.
-- Each evaluation script writes a `config` sheet in its results workbook
+- Each evaluation script writes an `experiment_config` sheet in its results workbook
   recording the parameters actually used for that run.

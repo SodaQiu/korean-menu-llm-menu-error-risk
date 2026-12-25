@@ -141,7 +141,8 @@ which imports the zero-shot module and overrides `build_prompt`.
 - 탕수육(소) -> 튀김류
 - 리치킨BBQ(L) -> 튀김류
 - [왜..자..꾸..생각나지..]매운 마늘간장치킨 -> 튀김류
-- 바베큐 통날개 치킨 -> 튀김류```
+- 바베큐 통날개 치킨 -> 튀김류
+```
 
 A fully rendered example prompt for one target menu item is therefore the
 template in `docs/01_zero_shot_prompt.md` with the block above in `[예시]` and

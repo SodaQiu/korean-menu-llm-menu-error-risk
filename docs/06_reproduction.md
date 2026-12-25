@@ -84,7 +84,8 @@ shipped flag file at the sample-ID level.
   the released gold set. The gold labels themselves were produced by the
   authors and are released with the menu names, which are publicly displayed
   menu information.
-- Frozen model outputs (per-item predictions, OOF score files, and the
-  development-set prediction workbooks used by the category-risk baseline)
-  are included in the repository. Raw API response logs and selected
-  generated artifacts are excluded from the release.
+- Frozen classification outputs and the required intermediate inputs
+  (including the development-set prediction workbooks used by the
+  category-risk baseline) are included; out-of-fold risk-score files are
+  regenerated using the provided fitting scripts. Raw API response logs and
+  selected generated artifacts are excluded from the release.
